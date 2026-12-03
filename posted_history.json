@@ -49,7 +49,8 @@
     "Security Information and Event Management Pros and Cons",
     "Insecure Deserialization Vulnerabilities",
     "Digital Asset Discovery and Validation",
-    "Input validation and sanitization techniques"
+    "Input validation and sanitization techniques",
+    "Understanding Cross-Site Request Forgery"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -60,7 +61,7 @@
     "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
     "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/"
   ],
-  "category_index": 0,
+  "category_index": 1,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -153,7 +154,8 @@
       "6b0acb8ac6d7f1e72240d827",
       "6b0c1fff6bb6589bea77ccb5",
       "6b0d8ca97790e89b76485989",
-      "6b0f4578667b9591ece6682c"
+      "6b0f4578667b9591ece6682c",
+      "6b10e05f29c7a3183cc5fa56"
     ],
     "instagram_stories": [
       "6ad5c51ffe198605b4ceb593",
@@ -195,7 +197,8 @@
       "6b0acb8b8e7dd71de78b530f",
       "6b0c1fff7efd61abd339bd61",
       "6b0d8ca9b822881ba1ad7c70",
-      "6b0f4579a547c92df8184f72"
+      "6b0f4579a547c92df8184f72",
+      "6b10e060d3dcc50e950e5184"
     ]
   }
 }
