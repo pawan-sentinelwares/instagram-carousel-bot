@@ -50,7 +50,8 @@
     "Insecure Deserialization Vulnerabilities",
     "Digital Asset Discovery and Validation",
     "Input validation and sanitization techniques",
-    "Understanding Cross-Site Request Forgery"
+    "Understanding Cross-Site Request Forgery",
+    "Artex AI Prompt Injection Vulnerability"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -59,9 +60,10 @@
     "https://thehackernews.com/2026/11/critical-langflow-flaws-could-let.html",
     "https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html",
     "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-    "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/"
+    "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
+    "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands"
   ],
-  "category_index": 1,
+  "category_index": 2,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -106,7 +108,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6accbfc2624c35d1cf1d95fe",
       "6ace140206d8b03d5e02a726",
       "6acf47843a46469ddbc76252",
       "6ad092b06295ecc932f6ad7c",
@@ -155,7 +156,8 @@
       "6b0c1fff6bb6589bea77ccb5",
       "6b0d8ca97790e89b76485989",
       "6b0f4578667b9591ece6682c",
-      "6b10e05f29c7a3183cc5fa56"
+      "6b10e05f29c7a3183cc5fa56",
+      "6b1247df2fdb99400bdfbb16"
     ],
     "instagram_stories": [
       "6ad5c51ffe198605b4ceb593",
@@ -198,7 +200,8 @@
       "6b0c1fff7efd61abd339bd61",
       "6b0d8ca9b822881ba1ad7c70",
       "6b0f4579a547c92df8184f72",
-      "6b10e060d3dcc50e950e5184"
+      "6b10e060d3dcc50e950e5184",
+      "6b1247e0a18c5738a0162af1"
     ]
   }
 }
