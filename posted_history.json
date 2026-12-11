@@ -55,7 +55,8 @@
     "Agentic AI in security validation",
     "Mixpanel security incident analysis",
     "Pros and cons of Bug Bounty programs",
-    "Understanding Path Traversal Vulnerabilities"
+    "Understanding Path Traversal Vulnerabilities",
+    "Exposure Management and Continuous Asset Monitoring"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -68,7 +69,7 @@
     "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
     "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
   ],
-  "category_index": 7,
+  "category_index": 8,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -113,7 +114,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6ad32e3c769b4579346ac55d",
       "6ad483440b0d72757a134bf9",
       "6ad5ba4238c1835cd440050c",
       "6ad5bc2ffe198605b4cc4ad3",
@@ -162,7 +162,8 @@
       "6b1408b61761efaf00312e41",
       "6b1559d38f3fff7d72f25832",
       "6b19910a0029786dd2b871b5",
-      "6b1af8dc852692b83d0089cf"
+      "6b1af8dc852692b83d0089cf",
+      "6b1c5b8f8f298016c65ed301"
     ],
     "instagram_stories": [
       "6ad5c51ffe198605b4ceb593",
@@ -210,7 +211,8 @@
       "6b1408b74720f928013e262f",
       "6b1559d41835e1e9e94d66e3",
       "6b19910b4da183702addcf59",
-      "6b1af8ddf45da9b16e725a6c"
+      "6b1af8ddf45da9b16e725a6c",
+      "6b1c5b8fb64bd9c0f1e50444"
     ]
   }
 }
