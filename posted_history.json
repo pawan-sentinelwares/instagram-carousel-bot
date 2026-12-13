@@ -57,7 +57,8 @@
     "Pros and cons of Bug Bounty programs",
     "Understanding Path Traversal Vulnerabilities",
     "Exposure Management and Continuous Asset Monitoring",
-    "Container Image Security"
+    "Container Image Security",
+    "Learning Subdomain Enumeration"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -70,7 +71,7 @@
     "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
     "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
   ],
-  "category_index": 0,
+  "category_index": 1,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -115,7 +116,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6ad5ba4238c1835cd440050c",
       "6ad5bc2ffe198605b4cc4ad3",
       "6ad5c51e38c1835cd442d0f4",
       "6ad72e6e9aa7670040a78abc",
@@ -164,7 +164,8 @@
       "6b19910a0029786dd2b871b5",
       "6b1af8dc852692b83d0089cf",
       "6b1c5b8f8f298016c65ed301",
-      "6b1d9c6bf30f22d706e31dba"
+      "6b1d9c6bf30f22d706e31dba",
+      "6b1ee789cc218f1d97c11373"
     ],
     "instagram_stories": [
       "6ad5c51ffe198605b4ceb593",
@@ -214,7 +215,8 @@
       "6b19910b4da183702addcf59",
       "6b1af8ddf45da9b16e725a6c",
       "6b1c5b8fb64bd9c0f1e50444",
-      "6b1d9c6c669944ad5fefaa86"
+      "6b1d9c6c669944ad5fefaa86",
+      "6b1ee7895f81751efe2382e1"
     ]
   }
 }
