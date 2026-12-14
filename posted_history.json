@@ -58,7 +58,8 @@
     "Understanding Path Traversal Vulnerabilities",
     "Exposure Management and Continuous Asset Monitoring",
     "Container Image Security",
-    "Learning Subdomain Enumeration"
+    "Learning Subdomain Enumeration",
+    "ASP.NET and IIS security vulnerabilities"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -69,9 +70,10 @@
     "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
     "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
     "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-    "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
   ],
-  "category_index": 1,
+  "category_index": 2,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -116,7 +118,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6ad5bc2ffe198605b4cc4ad3",
       "6ad5c51e38c1835cd442d0f4",
       "6ad72e6e9aa7670040a78abc",
       "6ad87fcb7143aca6ab063a75",
@@ -165,7 +166,8 @@
       "6b1af8dc852692b83d0089cf",
       "6b1c5b8f8f298016c65ed301",
       "6b1d9c6bf30f22d706e31dba",
-      "6b1ee789cc218f1d97c11373"
+      "6b1ee789cc218f1d97c11373",
+      "6b204f26d3285d20f38e84f2"
     ],
     "instagram_stories": [
       "6ad5c51ffe198605b4ceb593",
@@ -216,7 +218,8 @@
       "6b1af8ddf45da9b16e725a6c",
       "6b1c5b8fb64bd9c0f1e50444",
       "6b1d9c6c669944ad5fefaa86",
-      "6b1ee7895f81751efe2382e1"
+      "6b1ee7895f81751efe2382e1",
+      "6b204f26b27f954c3b086429"
     ]
   }
 }
