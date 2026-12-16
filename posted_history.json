@@ -60,7 +60,8 @@
     "Container Image Security",
     "Learning Subdomain Enumeration",
     "ASP.NET and IIS security vulnerabilities",
-    "Understanding Server-Side Request Forgery vulnerabilities"
+    "Understanding Server-Side Request Forgery vulnerabilities",
+    "Autonomous vulnerability validation workflows"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -74,7 +75,7 @@
     "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
     "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
   ],
-  "category_index": 3,
+  "category_index": 4,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -119,7 +120,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6ad72e6e9aa7670040a78abc",
       "6ad87fcb7143aca6ab063a75",
       "6ad9d225a013397d9328c546",
       "6adb22272baa602d02411eb3",
@@ -168,10 +168,10 @@
       "6b1d9c6bf30f22d706e31dba",
       "6b1ee789cc218f1d97c11373",
       "6b204f26d3285d20f38e84f2",
-      "6b21d43d71a67a0ed8d81dfb"
+      "6b21d43d71a67a0ed8d81dfb",
+      "6b22a78f598dfdcebbec0397"
     ],
     "instagram_stories": [
-      "6ad72e6e9aa7670040a78ae3",
       "6ad87fcc7f2a5e272ec94f3a",
       "6ad9d226aefa17e341fa779c",
       "6adb222881bbc7cbcf5bab28",
@@ -220,7 +220,8 @@
       "6b1d9c6c669944ad5fefaa86",
       "6b1ee7895f81751efe2382e1",
       "6b204f26b27f954c3b086429",
-      "6b21d43ecb7ccd9377a0a376"
+      "6b21d43ecb7ccd9377a0a376",
+      "6b22a79c47096617d7c3f81e"
     ]
   }
 }
