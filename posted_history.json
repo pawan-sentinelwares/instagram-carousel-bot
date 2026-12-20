@@ -63,7 +63,8 @@
     "Understanding Server-Side Request Forgery vulnerabilities",
     "Autonomous vulnerability validation workflows",
     "AI Agent Supply Chain Risks",
-    "Dynamic Application Security Testing Pros and Cons"
+    "Dynamic Application Security Testing Pros and Cons",
+    "Understanding XML External Entity Injection"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -78,7 +79,7 @@
     "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
     "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
   ],
-  "category_index": 6,
+  "category_index": 7,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -123,7 +124,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6adb22272baa602d02411eb3",
       "6adc6d768b3d437ddcab8243",
       "6addc3696887a2efc1f7238f",
       "6adf1eabfce97d27e51071a1",
@@ -172,10 +172,10 @@
       "6b21d43d71a67a0ed8d81dfb",
       "6b22a78f598dfdcebbec0397",
       "6b2507b72bc32512fae84cb8",
-      "6b2653054d1fecd24a9ef93b"
+      "6b2653054d1fecd24a9ef93b",
+      "6b27a54ec7a6e541bd26b5c2"
     ],
     "instagram_stories": [
-      "6adb222881bbc7cbcf5bab28",
       "6adc6d763d5b27036b749471",
       "6addc36a0b5343d070c249e7",
       "6adf1eab78f6291673ba5310",
@@ -224,7 +224,8 @@
       "6b21d43ecb7ccd9377a0a376",
       "6b22a79c47096617d7c3f81e",
       "6b2507b72bc32512fae84cba",
-      "6b26530687352906be14d0bc"
+      "6b26530687352906be14d0bc",
+      "6b27a54e8853afb10b217f9a"
     ]
   }
 }
