@@ -66,7 +66,8 @@
     "Dynamic Application Security Testing Pros and Cons",
     "Understanding XML External Entity Injection",
     "Dependency Management and Security",
-    "Learning Burp Suite Intruder"
+    "Learning Burp Suite Intruder",
+    "Tophant MopMonk AI security model update"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -79,9 +80,10 @@
     "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
     "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
     "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-    "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
   ],
-  "category_index": 1,
+  "category_index": 2,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -126,7 +128,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6adf1eabfce97d27e51071a1",
       "6ae06f61421e91122f79d481",
       "6ae1cb75979a56d9e57d14d9",
       "6ae32260dda228e8b1e18014",
@@ -175,10 +176,10 @@
       "6b2653054d1fecd24a9ef93b",
       "6b27a54ec7a6e541bd26b5c2",
       "6b290d167730a6ffb0e15751",
-      "6b2a57920ae31c9840a1e776"
+      "6b2a57920ae31c9840a1e776",
+      "6b2bab31bb9e79a598eba32a"
     ],
     "instagram_stories": [
-      "6adf1eab78f6291673ba5310",
       "6ae06f62158d7a72af91cde5",
       "6ae1cb76979a56d9e57d1526",
       "6ae322601db2603c2d98c313",
@@ -227,7 +228,8 @@
       "6b26530687352906be14d0bc",
       "6b27a54e8853afb10b217f9a",
       "6b290d167730a6ffb0e1581d",
-      "6b2a57924922e6db937f65df"
+      "6b2a57924922e6db937f65df",
+      "6b2bab32d2c51bc3825e8107"
     ]
   }
 }
