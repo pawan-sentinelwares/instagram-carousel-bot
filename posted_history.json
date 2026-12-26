@@ -69,7 +69,8 @@
     "Learning Burp Suite Intruder",
     "Tophant MopMonk AI security model update",
     "Understanding Command Injection Vulnerabilities",
-    "Autonomous AI Engineering for Security Validation"
+    "Autonomous AI Engineering for Security Validation",
+    "PaperCut NG MF Software Vulnerabilities"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -83,9 +84,10 @@
     "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
     "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
     "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-    "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+    "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
   ],
-  "category_index": 4,
+  "category_index": 5,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -130,7 +132,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6ae32260dda228e8b1e18014",
       "6ae474281c1ab1e7bc2f6790",
       "6ae5bda9ceb491e585ece74a",
       "6ae71b3af0984eef335e2938",
@@ -179,10 +180,10 @@
       "6b2a57920ae31c9840a1e776",
       "6b2bab31bb9e79a598eba32a",
       "6b2cfceffbf01ead730a2bc3",
-      "6b2e50a01190b2fe848e8aa5"
+      "6b2e50a01190b2fe848e8aa5",
+      "6b2f9afb9150bd720aa3f765"
     ],
     "instagram_stories": [
-      "6ae322601db2603c2d98c313",
       "6ae4742914812ff59675441f",
       "6ae5bdaaa1145743499acbcd",
       "6ae71b3b37c1acd2a0fce9a8",
@@ -231,7 +232,8 @@
       "6b2a57924922e6db937f65df",
       "6b2bab32d2c51bc3825e8107",
       "6b2cfcefcf4001168b7150ec",
-      "6b2e50a03b7750b7ea8527de"
+      "6b2e50a03b7750b7ea8527de",
+      "6b2f9afc2b0a871074370d5a"
     ]
   }
 }
